@@ -23,7 +23,7 @@ repository               : "yuchen/yuchenyang319.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "my-notion-face-transparent.png"
+  avatar           : "Avatar.png"
   name             : "Yuchen"
   pronouns         : "she/her"  
   bio              : "Phd Student in Biomedical Engineering"
